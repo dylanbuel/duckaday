@@ -1,4 +1,5 @@
 {
     "gifhy" : "gifhy key",
-    "webhook" : "full discord webhook url"
+    "webhook" : "full discord webhook url",
+    "log_webhook" : "full discord webhook url for logs"
 }
